@@ -119,7 +119,7 @@ Is the Keystone one of your three? Find your chord · link in bio""",
 
 Home and belonging. Keystones are the steady centre others lean on, the glue of a family or a circle. Their growing edge is letting themselves be held too.
 
-Is the Keystone one of your three? Hear it at thesoulchords.com/note/keystone"""))
+Is the Keystone one of your three? Find your chord · thesoulchords.com/note/keystone"""))
 
 # ---- Thu 19: The Twelve at a dinner party
 dinner = {
