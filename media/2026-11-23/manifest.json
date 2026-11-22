@@ -1,0 +1,173 @@
+{
+ "feed": [
+  {
+   "key": "beacon",
+   "series": "The Notes",
+   "title": "The Notes: the Beacon",
+   "ig": "The Beacon · D · 296.33 Hz\n\nRadiance and joy. Beacons light a room without trying, at a kitchen table or on a stage. Their growing edge is letting themselves be seen on dim days too.\n\nIs the Beacon one of your three? Find your chord · link in bio",
+   "fb": "The Beacon · D · 296.33 Hz\n\nRadiance and joy. Beacons light a room without trying, at a kitchen table or on a stage. Their growing edge is letting themselves be seen on dim days too.\n\nIs the Beacon one of your three? Find your chord · thesoulchords.com/note/beacon",
+   "files": [
+    "beacon_01.jpg",
+    "beacon_02.jpg",
+    "beacon_03.jpg",
+    "beacon_04.jpg"
+   ]
+  },
+  {
+   "key": "hardday",
+   "series": "The Twelve as…",
+   "title": "The Twelve on a hard day",
+   "ig": "The twelve on a hard day. Same grey sky, twelve ways love moves.\n\nWho shows up for you like this? Which one are you for the people you love?\n\nFind your chord · link in bio",
+   "fb": "The twelve on a hard day. Same grey sky, twelve ways love moves.\n\nWho shows up for you like this? Which one are you for the people you love?\n\nFind your chord · thesoulchords.com",
+   "files": [
+    "hardday_01.jpg",
+    "hardday_02.jpg",
+    "hardday_03.jpg",
+    "hardday_04.jpg",
+    "hardday_05.jpg",
+    "hardday_06.jpg",
+    "hardday_07.jpg",
+    "hardday_08.jpg",
+    "hardday_09.jpg",
+    "hardday_10.jpg",
+    "hardday_11.jpg",
+    "hardday_12.jpg",
+    "hardday_13.jpg",
+    "hardday_14.jpg"
+   ]
+  },
+  {
+   "key": "harmonize_kp",
+   "series": "Harmonize",
+   "title": "Harmonize: the Keystone + the Portal",
+   "ig": "Harmonize: the Keystone + the Portal\n\nOne holds the arch; the other opens the door. On the ring they sit either side of C, a whole tone apart, close enough to rub and to ring.\n\nWhich two notes meet in your life? Find your chord · link in bio",
+   "fb": "Harmonize: the Keystone + the Portal\n\nOne holds the arch; the other opens the door. On the ring they sit either side of C, a whole tone apart, close enough to rub and to ring.\n\nWhich two notes meet in your life? Find your chord · thesoulchords.com/note/keystone · thesoulchords.com/note/portal",
+   "files": [
+    "harmonize_kp_01.jpg",
+    "harmonize_kp_02.jpg",
+    "harmonize_kp_03.jpg",
+    "harmonize_kp_04.jpg",
+    "harmonize_kp_05.jpg"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "key": "pin_palette_beacon",
+   "board": "The 12 Soul Archetypes",
+   "link": "https://thesoulchords.com/note/beacon",
+   "title": "The Beacon soul archetype colour palette: radiance and joy, D at 296.33 Hz",
+   "desc": "The Beacon lights a room without trying: warmth, expression and celebration that lift everyone near them. Its colour is #D4935A, and its note is D at 296.33 Hz. One of twelve soul archetypes in The Soul Chords. Hear it, and find the three notes of your soul chord.",
+   "slot": "2026-11-23T20:10",
+   "file": "pin_palette_beacon.jpg"
+  },
+  {
+   "key": "pin_chart_hz",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com/archetypes",
+   "title": "The 12 soul notes and their frequencies in Hz: a sound healing reference chart from C to B",
+   "desc": "Twelve notes of the octave, twelve soul archetypes: C, the Wildling, at 264 Hz, up to B, the Portal, at 498.37 Hz, tuned to A = 444 Hz. A simple frequency chart for sound meditation and for finding the three notes of your soul chord.",
+   "slot": "2026-11-24T09:10",
+   "file": "pin_chart_hz.jpg"
+  },
+  {
+   "key": "pin_ritual_hum",
+   "board": "Morning Rituals",
+   "link": "https://thesoulchords.com",
+   "title": "Hum one note: a two-minute sound meditation for a calm morning ritual",
+   "desc": "The simplest morning ritual with sound: sit tall, hum one easy low note for a whole breath, and feel where it rings in your chest, throat and face. Five breaths, then begin the day. The Pythagoreans began each morning with gentle music; this is a way to begin yours.",
+   "slot": "2026-11-24T20:10",
+   "file": "pin_ritual_hum.jpg"
+  },
+  {
+   "key": "pin_quote_forge",
+   "board": "Ancient Wisdom Quotes",
+   "link": "https://thesoulchords.com",
+   "title": "“He heard the hammers ring out one harmony.” Boethius on how Pythagoras discovered music’s ratios",
+   "desc": "Around 520 Boethius told how Pythagoras, passing a blacksmith’s workshop, heard the hammers ring out one harmony from many sounds, then weighed them and found the octave, the fifth and the fourth in simple numbers. Ancient wisdom on sound and the music of the spheres.",
+   "slot": "2026-11-25T09:10",
+   "file": "pin_quote_forge.jpg"
+  },
+  {
+   "key": "pin_monochord",
+   "board": "Music of the Spheres",
+   "link": "https://thesoulchords.com",
+   "title": "The monochord: how Pythagoras found the octave, fifth and fourth in one string (2:1, 3:2, 4:3)",
+   "desc": "Pythagoras measured harmony with a single string. Half its length sounds the octave (2:1), two thirds the fifth (3:2), three quarters the fourth (4:3). The simplest ratios make the sweetest harmonies: the mathematics of music and the music of the spheres.",
+   "slot": "2026-11-25T20:10",
+   "file": "pin_monochord.jpg"
+  },
+  {
+   "key": "pin_which_hard_day",
+   "board": "Find Your Soul Chord",
+   "link": "https://thesoulchords.com",
+   "title": "Which soul archetype are you on a hard day? How the 12 soul notes show up for the people they love",
+   "desc": "One shows up with soup and stays, one breaks the mess into three small steps, one sends the song you needed. Twelve soul archetypes, twelve notes of the octave, twelve ways love moves on a hard day. Which one are you? Find your soul chord, free.",
+   "slot": "2026-11-26T09:10",
+   "file": "pin_which_hard_day.jpg"
+  },
+  {
+   "key": "pin_ritual_reset",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com",
+   "title": "A one-minute sound meditation for a hard day: hum, breathe, and listen to the silence",
+   "desc": "When the day is heavy: put a hand on your chest, hum one low note for as long as the breath lasts, then take one quiet breath and listen to the silence after. Three rounds, one minute. A gentle sound ritual for the soul.",
+   "slot": "2026-11-26T20:10",
+   "file": "pin_ritual_reset.jpg"
+  },
+  {
+   "key": "pin_palette_portal",
+   "board": "The 12 Soul Archetypes",
+   "link": "https://thesoulchords.com/note/portal",
+   "title": "The Portal soul archetype colour palette: passage between worlds, B at 498.37 Hz",
+   "desc": "The Portal is the passage between worlds, the open channel through which the new enters. Its colour is #5E9EA3, and its note is B at 498.37 Hz. One of twelve soul archetypes in The Soul Chords. Hear it, and find the three notes of your soul chord.",
+   "slot": "2026-11-27T09:10",
+   "file": "pin_palette_portal.jpg"
+  },
+  {
+   "key": "pin_quote_plato",
+   "board": "Ancient Wisdom Quotes",
+   "link": "https://thesoulchords.com",
+   "title": "“Harmony was given to us to bring the soul back into tune with itself.” Plato on music and the soul",
+   "desc": "In the Timaeus, Plato wrote that harmony moves like the soul itself, and that the Muses gave it to us not for idle pleasure but to bring an untuned soul back into harmony and agreement with itself. Ancient wisdom on sound, music and the soul.",
+   "slot": "2026-11-27T20:10",
+   "file": "pin_quote_plato.jpg"
+  },
+  {
+   "key": "pin_harmonize_kp",
+   "board": "Find Your Soul Chord",
+   "link": "https://thesoulchords.com",
+   "title": "The Keystone and the Portal: how two soul archetypes harmonize, C♯ and B",
+   "desc": "The Keystone (C♯, 279.70 Hz) holds the people in their life together; the Portal (B, 498.37 Hz) is how the new enters the world. One holds the arch, the other opens the door. Two of the twelve soul archetypes, and how their notes meet.",
+   "slot": "2026-11-28T09:10",
+   "file": "pin_harmonize_kp.jpg"
+  },
+  {
+   "key": "pin_wheel",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com/archetypes",
+   "title": "The colour wheel of sound: the 12 notes of the octave as 12 soul colours",
+   "desc": "Place the twelve notes of the octave around a circle, C at the top, and give each its colour: olive for C, terracotta for C♯, amber for D, all the way to sea teal for B. A colour wheel of sound for the twelve soul archetypes.",
+   "slot": "2026-11-28T20:10",
+   "file": "pin_wheel.jpg"
+  },
+  {
+   "key": "pin_three_notes",
+   "board": "Find Your Soul Chord",
+   "link": "https://thesoulchords.com",
+   "title": "What is your soul chord? The three notes of twelve that sound most clearly through you",
+   "desc": "Every soul carries all twelve notes of the octave, and three sound most clearly through you. Together they make your soul chord, with its own harmony and its own geometry on the circle. Find the three notes of your soul chord, free.",
+   "slot": "2026-11-29T09:10",
+   "file": "pin_three_notes.jpg"
+  },
+  {
+   "key": "pin_palette_fifth",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com",
+   "title": "The open fifth in colour: C and G, 264 and 395.56 Hz, the sound of the ratio 3:2",
+   "desc": "The open fifth is the most open harmony after the octave, found by Pythagoras in the ratio 3:2. Here it is in colour: olive green for C at 264 Hz, deep indigo for G at 395.56 Hz. A palette of sound and colour for sound meditation.",
+   "slot": "2026-11-29T20:10",
+   "file": "pin_palette_fifth.jpg"
+  }
+ ]
+}
