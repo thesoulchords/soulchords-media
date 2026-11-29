@@ -35,10 +35,29 @@ Newest at the bottom. One line per post: date · channel · series · title · m
     - Agrippa, Occult Philosophy II.28: https://sourcelibrary.org/q/BhN8HRm02ytqjcXZ6ci
   - Nov 23 am pin_ritual_open_fifth (Morning Rituals) · so next week's pins start Nov 23 8:10 pm
 
+## Week of Nov 23 · media/2026-11-23/ · built, NOT approved, NOT posted
+- Ready to reuse: open fifth Reel (media/attunements/morning_attunement_open_fifth_C_G.mp4), The Notes: the Beacon, The Twelve on a hard day, Harmonize: Keystone + Portal, 13 pins (manifest in media/2026-11-23/).
+
+## Week of Nov 30 (approved and scheduled Nov 29) · media/2026-11-30/
+- Nov 30 08:00 · Instagram + Facebook Reel · Morning Attunement · C♯, the Keystone · media/attunements/morning_attunement_Csharp_keystone.mp4
+- Dec 1 12:00 Instagram · 12:15 Facebook · The Notes · the Mirror (4 slides) · mirror_01–04
+- Dec 3 12:00 Instagram · 12:15 Facebook · The Twelve as… · teachers (14 slides) · teachers_01–14
+- Dec 5 12:00 Instagram · 12:15 Facebook · Chord Geometry · feature 1: the Cluster (5 slides) · cluster_01–05
+- Pins (9:10 am / 8:10 pm):
+  - Nov 30 pm pin_ritual_one_breath (Morning Rituals)
+  - Dec 1 pin_palette_mirror · pin_chart_threads (The 12 Soul Archetypes)
+  - Dec 2 pin_quote_spheres (Ancient Wisdom Quotes) · pin_circle_fifths (Music of the Spheres)
+  - Dec 3 pin_which_teachers (Find Your Soul Chord) · pin_ritual_three_sounds (Sound and the Soul)
+  - Dec 4 pin_palette_alchemist (The 12 Soul Archetypes) · pin_quote_evening (Ancient Wisdom Quotes)
+    - Iamblichus, Life of Pythagoras ch. XV (Taylor 1818), p. 32, both quotes: https://sourcelibrary.org/q/BhAuMHswnEb2cNZaVjN
+  - Dec 5 pin_geometry_cluster (Find Your Soul Chord) · pin_palette_visionary (The 12 Soul Archetypes)
+  - Dec 6 pin_octave (Music of the Spheres) · pin_ritual_evening (Sound and the Soul)
+
 ## Rotations
-- Morning Attunement: C (Wildling) Nov 16. Next: open fifth C + G (Nov 23), then C♯, then open fifth, then D…
-- The Notes: Wildling, Visionary, Keystone done. Next: Beacon (Nov 24), Mirror, Wayshower.
-- Ancient Voices: Boethius, Ptolemy done. Pins used: Boethius, Ptolemy, Macrobius, Agrippa quotes; Boethius three kinds of music.
-- The Twelve as…: baristas, dinner party done. Next: on a hard day (Nov 26).
-- Chord Geometry (renamed from Chord Shapes on Nov 10; use "geometry" from now on): intro done, intro re-made as a tall pin Nov 21. Features: none yet; Cluster first (week 3).
-- Harmonize: next Keystone + Portal (Nov 28).
+- Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G rendered but unposted (Nov 23): use it Dec 7. Then D (Beacon), open fifth, D♯…
+- The Notes: Wildling, Visionary, Keystone, Mirror done. Beacon built but unposted (Nov 23). Next: Wayshower (Dec 8).
+- Ancient Voices: Boethius, Ptolemy done. Pins used: Boethius, Ptolemy, Macrobius, Agrippa quotes; Boethius three kinds of music; Iamblichus (spheres; evening and dawn songs). Unposted: Boethius forge, Plato Timaeus pins (Nov 23).
+- The Twelve as…: baristas, dinner party, teachers done. On a hard day built but unposted (Nov 23). Next: in the group chat (Dec 10).
+- Chord Geometry: intro done, intro re-made as a tall pin Nov 21. Features: Cluster (Dec 5). Next feature: another of the 13.
+- Harmonize: Keystone + Portal built but unposted (Nov 23).
+- Mathematics: next 2:1, 3:2, 4:3 (Dec 12). Pins used: monochord ratios chart (Nov 12), circle of fifths, octave 2:1.

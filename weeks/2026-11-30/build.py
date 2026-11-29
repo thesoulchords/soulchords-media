@@ -218,7 +218,7 @@ def palette_pin(slug, line, slot):
 <div style="font-family:Fig;font-size:30px;letter-spacing:.2em">{k[4]}</div>
 <div style="font-family:Corm;font-size:40px;margin-top:10px">{k[2]} · {k[3]} Hz</div></div>
 <div class="b" style="font-size:38px;margin-top:56px;max-width:760px">{line}</div>""", IVORY, INK, f"Hear the {k[1]} · thesoulchords.com"),
-     title=f"The {k[1]} soul archetype colour palette: {lc(THREAD[slug])}, {k[2]} at {k[3]} Hz",
+     title=(f"The {k[1]} soul archetype colour palette: {lc(THREAD[slug])}, {k[2]} at {k[3]} Hz" if len(THREAD[slug]) < 30 else f"The {k[1]} soul archetype palette: {lc(THREAD[slug])}, {k[2]} at {k[3]} Hz"),
      desc=DESC[slug]), slot))
 
 def quote_pin(key, q, who, title, desc, slot, size=72):
@@ -316,7 +316,7 @@ palette_pin("alchemist", "Others feel something change around an Alchemist: a ro
 # 9 Fri 4 pm: quote, Iamblichus on songs at evening and morning
 quote_pin("pin_quote_evening", "In the evening he freed them from the day’s tumult with music; at dawn, from the heaviness of night, with songs and the lyre.",
  "Iamblichus, on the Pythagoreans · c. 300",
- "“In the evening, music; at dawn, songs and the lyre.” How the Pythagoreans used sound to begin and end the day",
+ "“In the evening, music; at dawn, the lyre.” How the Pythagoreans began and ended the day with sound",
  "Iamblichus wrote that Pythagoras used melodies at evening to free his students from the day’s tumult and give them quiet sleep, and at dawn, songs and the lyre to lift the heaviness of the night. An ancient sound ritual for morning and evening, and spiritual wisdom on music and the soul.",
  "2026-12-04T20:10", 62)
 
