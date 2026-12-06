@@ -1,0 +1,179 @@
+{
+ "feed": [
+  {
+   "key": "wayshower",
+   "series": "The Notes",
+   "title": "The Notes: the Wayshower",
+   "ig": "The Wayshower · E · 332.62 Hz\n\nThe courage to go first. Wayshowers walk ahead where there is no path yet, carried by an inner knowing they can’t switch off. Their growing edge is setting the torch down to rest.\n\nIs the Wayshower one of your three? Find your chord · link in bio",
+   "fb": "The Wayshower · E · 332.62 Hz\n\nThe courage to go first. Wayshowers walk ahead where there is no path yet, carried by an inner knowing they can’t switch off. Their growing edge is setting the torch down to rest.\n\nIs the Wayshower one of your three? Find your chord · thesoulchords.com/note/wayshower",
+   "files": [
+    "wayshower_01.jpg",
+    "wayshower_02.jpg",
+    "wayshower_03.jpg",
+    "wayshower_04.jpg"
+   ]
+  },
+  {
+   "key": "groupchat",
+   "series": "The Twelve as…",
+   "title": "The Twelve in the group chat",
+   "ig": "The twelve in the group chat. Same chat, same plans, twelve ways love moves.\n\nWhich one are you, and which one hasn’t replied since Tuesday?\n\nFind your chord · link in bio",
+   "fb": "The twelve in the group chat. Same chat, same plans, twelve ways love moves.\n\nWhich one are you, and which one hasn’t replied since Tuesday?\n\nFind your chord · thesoulchords.com",
+   "files": [
+    "groupchat_01.jpg",
+    "groupchat_02.jpg",
+    "groupchat_03.jpg",
+    "groupchat_04.jpg",
+    "groupchat_05.jpg",
+    "groupchat_06.jpg",
+    "groupchat_07.jpg",
+    "groupchat_08.jpg",
+    "groupchat_09.jpg",
+    "groupchat_10.jpg",
+    "groupchat_11.jpg",
+    "groupchat_12.jpg",
+    "groupchat_13.jpg",
+    "groupchat_14.jpg"
+   ]
+  },
+  {
+   "key": "ratios",
+   "series": "Mathematics of Harmony",
+   "title": "Mathematics: 2:1, 3:2, 4:3",
+   "ig": "2:1 is the octave. 3:2 is the fifth. 4:3 is the fourth.\n\nWhen two notes meet in small, simple numbers, their waves keep arriving together, and the ear hears rest. The Pythagoreans found all three in one, two, three and four.\n\nWhich one do you hear first in a song you love? Find your chord · link in bio",
+   "fb": "2:1 is the octave. 3:2 is the fifth. 4:3 is the fourth.\n\nWhen two notes meet in small, simple numbers, their waves keep arriving together, and the ear hears rest. The Pythagoreans found all three in one, two, three and four.\n\nWhich one do you hear first in a song you love? Find your chord · thesoulchords.com",
+   "files": [
+    "ratios_01.jpg",
+    "ratios_02.jpg",
+    "ratios_03.jpg",
+    "ratios_04.jpg",
+    "ratios_05.jpg",
+    "ratios_06.jpg"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "key": "pin_palette_fifth",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com",
+   "title": "The open fifth in colour: C and G, 264 and 395.56 Hz, the sound of the ratio 3:2",
+   "desc": "The open fifth is the most open harmony after the octave, found by Pythagoras in the ratio 3:2. Here it is in colour: olive green for C at 264 Hz, deep indigo for G at 395.56 Hz. A palette of sound and colour for sound meditation.",
+   "slot": "2026-12-07T20:10",
+   "file": "pin_palette_fifth.jpg"
+  },
+  {
+   "key": "pin_palette_wayshower",
+   "board": "The 12 Soul Archetypes",
+   "link": "https://thesoulchords.com/note/wayshower",
+   "title": "The Wayshower soul archetype colour palette: the courage to go first, E at 332.62 Hz",
+   "desc": "The Wayshower goes first, walking ahead where there is no path yet. Its colour is #A9483A, and its note is E at 332.62 Hz. One of twelve soul archetypes in The Soul Chords. Hear it, and find the three notes of your soul chord.",
+   "slot": "2026-12-08T09:10",
+   "file": "pin_palette_wayshower.jpg"
+  },
+  {
+   "key": "pin_chart_hz",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com/archetypes",
+   "title": "The 12 soul notes and their frequencies in Hz: a sound meditation reference chart from C to B",
+   "desc": "Twelve notes of the octave, twelve soul archetypes: C, the Wildling, at 264 Hz, up to B, the Portal, at 498.37 Hz, tuned to A = 444 Hz. A simple frequency chart for sound meditation and for finding the three notes of your soul chord.",
+   "slot": "2026-12-08T20:10",
+   "file": "pin_chart_hz.jpg"
+  },
+  {
+   "key": "pin_quote_cicero",
+   "board": "Ancient Wisdom Quotes",
+   "link": "https://thesoulchords.com",
+   "title": "“What is this sound, so great and so sweet?” Cicero on the music of the spheres",
+   "desc": "In Cicero’s Dream of Scipio, Scipio stands among the stars and hears a sound so great and so sweet that he has to ask what it is. The answer: the music of the spheres, made by the turning heavens themselves. Ancient wisdom on sound and the soul, c. 51 BC.",
+   "slot": "2026-12-09T09:10",
+   "file": "pin_quote_cicero.jpg"
+  },
+  {
+   "key": "pin_chart_intervals",
+   "board": "Music of the Spheres",
+   "link": "https://thesoulchords.com",
+   "title": "The 12 musical intervals and their ratios: a music theory chart from minor second to octave",
+   "desc": "Every interval within one octave and its pure ratio: the fifth is 3:2, the fourth 4:3, the major third 5:4, all the way to the octave, 2:1. The smaller the numbers, the more the sound rests; the larger, the more it rubs. A simple reference chart for music theory and the mathematics of harmony.",
+   "slot": "2026-12-09T20:10",
+   "file": "pin_chart_intervals.jpg"
+  },
+  {
+   "key": "pin_which_groupchat",
+   "board": "Find Your Soul Chord",
+   "link": "https://thesoulchords.com",
+   "title": "Which soul archetype are you in the group chat? The 12 soul notes, one message each",
+   "desc": "One sends a photo of the moon with no caption, one remembers every birthday, one pins the plan after forty messages about dinner. Twelve soul archetypes, twelve notes of the octave, twelve ways love moves in a group chat. Which one are you? Find your soul chord, free.",
+   "slot": "2026-12-10T09:10",
+   "file": "pin_which_groupchat.jpg"
+  },
+  {
+   "key": "pin_ritual_one_sound",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com",
+   "title": "Follow one sound to its end: a one-minute sound meditation with a bell, a bowl or a glass",
+   "desc": "A one-minute sound meditation for anyone: strike something that rings, a bell, a singing bowl, a glass or a single piano key, and follow the sound until you can’t tell it from the quiet. Then do it once more. A simple listening practice for the soul.",
+   "slot": "2026-12-10T20:10",
+   "file": "pin_ritual_one_sound.jpg"
+  },
+  {
+   "key": "pin_palette_architect",
+   "board": "The 12 Soul Archetypes",
+   "link": "https://thesoulchords.com/note/architect",
+   "title": "The Architect soul archetype palette: the order that lets energy flow, A at 444 Hz",
+   "desc": "The Architect builds the structures, systems and spaces that let everything else work, and brings calm order where there was chaos. Its colour is #6E7780, and its note is A at 444 Hz. One of twelve soul archetypes in The Soul Chords. Hear it, and find the three notes of your soul chord.",
+   "slot": "2026-12-11T09:10",
+   "file": "pin_palette_architect.jpg"
+  },
+  {
+   "key": "pin_quote_kepler",
+   "board": "Ancient Wisdom Quotes",
+   "link": "https://thesoulchords.com",
+   "title": "“The movements of the heavens are an everlasting harmony.” Kepler on the music of the spheres",
+   "desc": "In 1619 the astronomer Johannes Kepler measured the planets’ speeds, compared them as musical intervals, and wrote that the movements of the heavens are nothing but an everlasting harmony, one for the mind and not the voice. The music of the spheres, two thousand years after Pythagoras.",
+   "slot": "2026-12-11T20:10",
+   "file": "pin_quote_kepler.jpg"
+  },
+  {
+   "key": "pin_ratios",
+   "board": "Music of the Spheres",
+   "link": "https://thesoulchords.com",
+   "title": "Why harmony sounds like harmony: the octave, fifth and fourth as waves (2:1, 3:2, 4:3)",
+   "desc": "Two notes sound at rest together when their waves keep meeting. In the octave (2:1) they meet on every wave of the lower note, in the fifth (3:2) on every second, in the fourth (4:3) on every third. Pythagoras’s three ratios drawn as sound waves: the mathematics of music and the music of the spheres.",
+   "slot": "2026-12-12T09:10",
+   "file": "pin_ratios.jpg"
+  },
+  {
+   "key": "pin_palette_noble",
+   "board": "The 12 Soul Archetypes",
+   "link": "https://thesoulchords.com/note/noble",
+   "title": "The Noble soul archetype colour palette: peace for all beings, F at 352.40 Hz",
+   "desc": "The Noble carries an inner compass of fairness and a heart that reaches far beyond itself. Its colour is #6E9C87, and its note is F at 352.40 Hz. One of twelve soul archetypes in The Soul Chords. Hear it, and find the three notes of your soul chord.",
+   "slot": "2026-12-12T20:10",
+   "file": "pin_palette_noble.jpg"
+  },
+  {
+   "key": "pin_wheel",
+   "board": "Sound and the Soul",
+   "link": "https://thesoulchords.com/archetypes",
+   "title": "The colour wheel of sound: the 12 notes of the octave as 12 soul colours",
+   "desc": "Place the twelve notes of the octave around a circle, C at the top, and give each its colour: olive for C, terracotta for C♯, amber for D, all the way to sea teal for B. A colour wheel of sound for the twelve soul archetypes.",
+   "slot": "2026-12-13T09:10",
+   "file": "pin_wheel.jpg"
+  },
+  {
+   "key": "pin_ritual_week_note",
+   "board": "Morning Rituals",
+   "link": "https://thesoulchords.com/archetypes",
+   "title": "Choose a note for the week: a Sunday evening sound ritual for calmer mornings",
+   "desc": "A small Sunday ritual: listen to the twelve soul notes one after another, notice which one you’d like to hear again, and let it be the first sound of your morning all week. One minute a day, the way the Pythagoreans began each day with a gentle melody.",
+   "slot": "2026-12-13T20:10",
+   "file": "pin_ritual_week_note.jpg"
+  }
+ ],
+ "reel": {
+  "file": "media/attunements/morning_attunement_open_fifth_C_G.mp4",
+  "ig": "The Pythagoreans played a gentle melody at dawn, so the soul could leave sleep and meet the day well-tuned.\n\nThis week, two notes together: C and G, the open fifth, 264 and 395.56 Hz. Pythagoras heard it in the ratio 3:2. Breathe inside it for one minute before the day begins. Which note would you wake to?\n\nFind your chord · link in bio",
+  "fb": "The Pythagoreans played a gentle melody at dawn, so the soul could leave sleep and meet the day well-tuned.\n\nThis week, two notes together: C and G, the open fifth, 264 and 395.56 Hz. Pythagoras heard it in the ratio 3:2. Breathe inside it for one minute before the day begins. Which note would you wake to?\n\nFind your chord · thesoulchords.com"
+ }
+}
