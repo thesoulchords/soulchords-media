@@ -53,6 +53,11 @@ Newest at the bottom. One line per post: date · channel · series · title · m
   - Dec 5 pin_geometry_cluster (Find Your Soul Chord) · pin_palette_visionary (The 12 Soul Archetypes)
   - Dec 6 pin_octave (Music of the Spheres) · pin_ritual_evening (Sound and the Soul)
 
+## Week of Dec 7 · media/2026-12-07/ · built Dec 6, awaiting approval, NOT scheduled
+- Open fifth Reel, The Notes: the Wayshower, The Twelve in the group chat, Mathematics: 2:1, 3:2, 4:3, 13 pins (manifest in media/2026-12-07/).
+- Pins reused from Nov 23 (never posted): pin_palette_fifth, pin_chart_hz, pin_wheel.
+- Quote sources: Cicero, Dream of Scipio, in Macrobius II.1: https://sourcelibrary.org/q/Bh4JidBMyNOVLnhiKji · Kepler, Harmony of the World V (1619): https://sourcelibrary.org/q/BftPwBHdlOkcSHlHuD7
+
 ## Rotations
 - Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G rendered but unposted (Nov 23): use it Dec 7. Then D (Beacon), open fifth, D♯…
 - The Notes: Wildling, Visionary, Keystone, Mirror done. Beacon built but unposted (Nov 23). Next: Wayshower (Dec 8).
