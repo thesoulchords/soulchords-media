@@ -53,16 +53,27 @@ Newest at the bottom. One line per post: date · channel · series · title · m
   - Dec 5 pin_geometry_cluster (Find Your Soul Chord) · pin_palette_visionary (The 12 Soul Archetypes)
   - Dec 6 pin_octave (Music of the Spheres) · pin_ritual_evening (Sound and the Soul)
 
-## Week of Dec 7 · media/2026-12-07/ · built Dec 6, awaiting approval, NOT scheduled
-- Open fifth Reel, The Notes: the Wayshower, The Twelve in the group chat, Mathematics: 2:1, 3:2, 4:3, 13 pins (manifest in media/2026-12-07/).
-- Pins reused from Nov 23 (never posted): pin_palette_fifth, pin_chart_hz, pin_wheel.
-- Quote sources: Cicero, Dream of Scipio, in Macrobius II.1: https://sourcelibrary.org/q/Bh4JidBMyNOVLnhiKji · Kepler, Harmony of the World V (1619): https://sourcelibrary.org/q/BftPwBHdlOkcSHlHuD7
+## Week of Dec 7 (approved and scheduled Dec 7) · media/2026-12-07/
+- Reel · Morning Attunement · open fifth C + G · media/attunements/morning_attunement_open_fifth_C_G.mp4 · approved after its Dec 7 08:00 slot, NOT yet scheduled: waiting for a new time (Dec 9 08:00 suggested)
+- Dec 8 12:00 Instagram · 12:15 Facebook · The Notes · the Wayshower (4 slides) · wayshower_01–04
+- Dec 10 12:00 Instagram · 12:15 Facebook · The Twelve as… · in the group chat (14 slides) · groupchat_01–14
+- Dec 12 12:00 Instagram · 12:15 Facebook · Mathematics · 2:1, 3:2, 4:3 (6 slides) · ratios_01–06
+- Pins (9:10 am / 8:10 pm):
+  - Dec 7 pm pin_palette_fifth (Sound and the Soul; made for Nov 23)
+  - Dec 8 pin_palette_wayshower (The 12 Soul Archetypes) · pin_chart_hz (Sound and the Soul; made for Nov 23)
+  - Dec 9 pin_quote_cicero (Ancient Wisdom Quotes) · pin_chart_intervals (Music of the Spheres)
+    - Cicero, Dream of Scipio, in Macrobius II.1: https://sourcelibrary.org/q/Bh4JidBMyNOVLnhiKji
+  - Dec 10 pin_which_groupchat (Find Your Soul Chord) · pin_ritual_one_sound (Sound and the Soul)
+  - Dec 11 pin_palette_architect (The 12 Soul Archetypes) · pin_quote_kepler (Ancient Wisdom Quotes)
+    - Kepler, Harmony of the World V (1619): https://sourcelibrary.org/q/BftPwBHdlOkcSHlHuD7
+  - Dec 12 pin_ratios (Music of the Spheres) · pin_palette_noble (The 12 Soul Archetypes)
+  - Dec 13 pin_wheel (Sound and the Soul; made for Nov 23) · pin_ritual_week_note (Morning Rituals)
 
 ## Rotations
-- Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G rendered but unposted (Nov 23): use it Dec 7. Then D (Beacon), open fifth, D♯…
-- The Notes: Wildling, Visionary, Keystone, Mirror done. Beacon built but unposted (Nov 23). Next: Wayshower (Dec 8).
-- Ancient Voices: Boethius, Ptolemy done. Pins used: Boethius, Ptolemy, Macrobius, Agrippa quotes; Boethius three kinds of music; Iamblichus (spheres; evening and dawn songs). Unposted: Boethius forge, Plato Timaeus pins (Nov 23).
-- The Twelve as…: baristas, dinner party, teachers done. On a hard day built but unposted (Nov 23). Next: in the group chat (Dec 10).
+- Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G: week of Dec 7. Next: D (Beacon), open fifth, D♯…
+- The Notes: Wildling, Visionary, Keystone, Mirror, Wayshower done. Beacon built but unposted (Nov 23).
+- Ancient Voices: Boethius, Ptolemy done. Pins used: Boethius, Ptolemy, Macrobius, Agrippa quotes; Boethius three kinds of music; Iamblichus (spheres; evening and dawn songs); Cicero; Kepler. Unposted: Boethius forge, Plato Timaeus pins (Nov 23).
+- The Twelve as…: baristas, dinner party, teachers, group chat done. On a hard day built but unposted (Nov 23).
 - Chord Geometry: intro done, intro re-made as a tall pin Nov 21. Features: Cluster (Dec 5). Next feature: another of the 13.
 - Harmonize: Keystone + Portal built but unposted (Nov 23).
-- Mathematics: next 2:1, 3:2, 4:3 (Dec 12). Pins used: monochord ratios chart (Nov 12), circle of fifths, octave 2:1.
+- Mathematics: hammers, 2:1 3:2 4:3 done. Pins used: monochord ratios chart (Nov 12), circle of fifths, octave 2:1, interval ratios, ratios as waves.
