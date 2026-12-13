@@ -69,6 +69,13 @@ Newest at the bottom. One line per post: date · channel · series · title · m
   - Dec 12 pin_ratios (Music of the Spheres) · pin_palette_noble (The 12 Soul Archetypes)
   - Dec 13 pin_wheel (Sound and the Soul; made for Nov 23) · pin_ritual_week_note (Morning Rituals)
 
+## Week of Dec 14 (first daily week) · media/2026-12-14/ · built, awaiting approval
+- Reel: Morning Attunement · D, the Beacon · media/attunements/morning_attunement_D_beacon.mp4
+- Tue The Notes: the Beacon (from Nov 23) · Wed Ancient Voices III: Plato, Timaeus 47d · Thu The Twelve on a hard day (from Nov 23) · Fri Harmonize: Keystone + Portal (from Nov 23) · Sat Chord Geometry feature 2: the Augmented · Sun Ancient Voices IV: Macrobius
+  - Plato, Timaeus 47d (Jowett 1871): https://sourcelibrary.org/q/BeqYUOswGqYzFfFK4Fo
+  - Macrobius, Commentary on the Dream of Scipio II.3, p. 593 (carousel and pin_quote_muses): https://sourcelibrary.org/q/Bh4JidBMyNOVLnhiKjt
+- 14 pins, Dec 14 09:10 to Dec 20 20:10: seven new (ritual_dawn, palette_manifestor, which_winter, chart_wavelengths, geometry_augmented, quote_muses, palette_activator), seven from Nov 23 (ritual_hum, palette_beacon, quote_forge, quote_plato, which_hard_day, harmonize_kp, palette_portal)
+
 ## Rotations
 - Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G: week of Dec 7. Next: D (Beacon), open fifth, D♯…
 - The Notes: Wildling, Visionary, Keystone, Mirror, Wayshower done. Beacon built but unposted (Nov 23).
