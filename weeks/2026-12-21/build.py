@@ -4,7 +4,7 @@ Run from anywhere: python3 weeks/2026-12-21/build.py
 Writes JPEG (q92) into media/2026-12-21/ and a manifest.json beside them.
 The week of Dec 14 was built but never approved or posted, so its seven feed posts,
 its Reel (D, the Beacon) and eight of its pins are carried into this week unchanged.
-Six new pins: winter solstice ritual, Wildling palette, the twelve as gift-givers,
+Five new pins: winter solstice ritual, Wildling palette, the twelve as gift-givers,
 twelve days of sound, the six distances between two notes.
 Quote sources (carried posts and pins):
   Plato, Timaeus 47d (Jowett, 1871), https://sourcelibrary.org/q/BeqYUOswGqYzFfFK4Fo
