@@ -81,6 +81,13 @@ Newest at the bottom. One line per post: date · channel · series · title · m
 - 14 pins, Dec 21 09:10 to Dec 27 20:10. Five new: ritual_solstice, palette_wildling, which_gifts, ritual_twelve_days, chart_two_notes. Nine carried from Dec 14, never posted: ritual_dawn, palette_beacon, quote_plato, quote_forge, harmonize_kp, geometry_augmented, which_winter, quote_muses, palette_portal
 - Still unposted for later weeks: pin_ritual_hum, pin_palette_manifestor, pin_palette_activator, pin_chart_wavelengths (media/2026-12-14/)
 
+## Week of Dec 28 · media/2026-12-28/ · built, awaiting approval
+- The Dec 21 week was never approved (nothing has posted since Dec 13 feed / Dec 14 pins). Carried: Mon Reel D, the Beacon · Tue The Notes: the Beacon · Wed Ancient Voices III: Plato · Fri Harmonize: Keystone + Portal · Sat Chord Geometry: the Augmented · Sun Ancient Voices IV: Macrobius
+- New: Thu Dec 31 The Twelve on New Year's Eve (14 slides, nye_01–14). The Twelve on a hard day stays banked (media/2026-12-21/hardday_*).
+- 14 pins, Dec 28 09:10 to Jan 3 20:10. Two new: which_midnight, ritual_first_dawn. Twelve never posted, carried: ritual_dawn, ritual_twelve_days, palette_beacon, palette_wildling, quote_plato, chart_wavelengths, harmonize_kp, chart_two_notes, geometry_augmented, which_winter, quote_muses, palette_portal
+- Retired (seasonal, past): pin_ritual_solstice, pin_which_gifts. Still banked: pin_quote_forge, pin_ritual_hum, pin_palette_manifestor, pin_palette_activator
+- Month-end numbers (Nov 9 to Dec 27): Reels reached 100 (C) and 48 (C♯); carousels since Nov 17 reached 1–4 each. Top pins are reference charts (archetypes at a glance 1,533 impressions; frequencies 973; circle of fifths 616); quote pins lowest (1–45).
+
 ## Rotations
 - Morning Attunement: C (Wildling) Nov 16, C♯ (Keystone) Nov 30. Open fifth C + G: week of Dec 7. D (Beacon) built Dec 14, now set for Dec 21. Next: open fifth, D♯…
 - The Notes: Wildling, Visionary, Keystone, Mirror, Wayshower done. Beacon built but unposted (Nov 23).
